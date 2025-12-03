@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RUWANA - Servicios</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+        <span class="brand-badge">R</span> RUWANA
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navServ">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navServ">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="servicios.html">Servicios</a></li>
+          <li class="nav-item">
+            <a class="btn btn-outline-primary px-3" href="whatsapp.html">
+              <i class="fa-brands fa-whatsapp me-1"></i> Contactar
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO Servicios (degradado pastel vivo) -->
+  <section class="hero-services d-flex align-items-center position-relative overflow-hidden">
+    <div class="container text-center text-white position-relative z-1">
+      <h1 class="display-6 fw-bold mb-2 fade-up">Servicios del hogar confiables</h1>
+      <p class="lead mb-3 fade-up delay-1">
+        Elige el servicio que necesites: limpieza, cocina, niñera o cuidado de adultos mayores.
+      </p>
+      <p class="small mb-0 fade-up delay-2">
+        Personal verificado, capacitado y acompañado por RUNAWA.
+      </p>
+    </div>
+    <div class="hero-services-overlay"></div>
+  </section>
+
+  <!-- Servicios -->
+  <main class="container py-5">
+    <div class="row justify-content-between align-items-center mb-4 gy-3">
+      <div class="col-md-6 fade-up">
+        <h2 class="fw-bold mb-1">Nuestros servicios</h2>
+        <p class="text-muted mb-0 small">
+          Precios referenciales por jornada. Podemos adaptar el servicio según tus necesidades.
+        </p>
+      </div>
+      <div class="col-md-6 text-md-end fade-up delay-1">
+        <span class="badge rounded-pill bg-soft-primary text-primary">
+          <i class="fa-solid fa-shield-heart me-1"></i> Garantía RUNAWA
+        </span>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Servicio 1 -->
+      <div class="col-md-4 fade-up delay-1">
+        <div class="service-card p-4 rounded-4 shadow-sm h-100 d-flex flex-column">
+          <div class="d-flex align-items-center justify-content-between mb-3">
+            <h5 class="fw-bold mb-0">Limpieza profunda</h5>
+            <span class="badge bg-soft-primary text-primary">
+              <i class="fa-solid fa-broom"></i>
+            </span>
+          </div>
+          <p class="small text-muted">
+            Desinfección de ambientes, limpieza de polvo, pisos, baños y cocina. Ideal para limpiezas generales.
+          </p>
+          <ul class="small text-muted mb-3 ps-3">
+            <li>Duración sugerida: 4 a 6 horas</li>
+            <li>Incluye limpieza de superficies principales</li>
+            <li>Opcional: limpieza profunda de cocina</li>
+          </ul>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div>
+              <div class="small text-muted">Desde</div>
+              <strong>S/ 70</strong>
+            </div>
+            <a href="whatsapp.html" class="btn btn-sm btn-outline-primary">
+              Reservar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Servicio 2 -->
+      <div class="col-md-4 fade-up delay-2">
+        <div class="service-card p-4 rounded-4 shadow-sm h-100 d-flex flex-column">
+          <div class="d-flex align-items-center justify-content-between mb-3">
+            <h5 class="fw-bold mb-0">Cuidado adulto mayor</h5>
+            <span class="badge bg-soft-success text-success">
+              <i class="fa-solid fa-hand-holding-heart"></i>
+            </span>
+          </div>
+          <p class="small text-muted">
+            Acompañamiento, apoyo en higiene, movilidad básica y recordatorio de medicamentos.
+          </p>
+          <ul class="small text-muted mb-3 ps-3">
+            <li>Atención empática y respetuosa</li>
+            <li>Reportes básicos a la familia</li>
+            <li>Horarios diurnos y nocturnos</li>
+          </ul>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div>
+              <div class="small text-muted">Desde</div>
+              <strong>S/ 85</strong>
+            </div>
+            <a href="whatsapp.html" class="btn btn-sm btn-outline-primary">
+              Reservar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Servicio 3 -->
+      <div class="col-md-4 fade-up delay-3">
+        <div class="service-card p-4 rounded-4 shadow-sm h-100 d-flex flex-column">
+          <div class="d-flex align-items-center justify-content-between mb-3">
+            <h5 class="fw-bold mb-0">Niñera / Supervisión</h5>
+            <span class="badge bg-soft-warning text-warning">
+              <i class="fa-solid fa-children"></i>
+            </span>
+          </div>
+          <p class="small text-muted">
+            Cuidado responsable de niñas y niños, actividades lúdicas y apoyo en tareas escolares.
+          </p>
+          <ul class="small text-muted mb-3 ps-3">
+            <li>Actividades acordes a la edad</li>
+            <li>Apoyo en rutinas del hogar</li>
+            <li>Horarios flexibles</li>
+          </ul>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div>
+              <div class="small text-muted">Desde</div>
+              <strong>S/ 60</strong>
+            </div>
+            <a href="whatsapp.html" class="btn btn-sm btn-outline-primary">
+              Reservar
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- Servicio 4 -->
+      <div class="col-md-4 fade-up delay-2">
+        <div class="service-card p-4 rounded-4 shadow-sm h-100 d-flex flex-column">
+          <div class="d-flex align-items-center justify-content-between mb-3">
+            <h5 class="fw-bold mb-0">Servicio de cocina</h5>
+            <span class="badge bg-soft-success text-success">
+              <i class="fa-solid fa-hand-holding-heart"></i>
+            </span>
+          </div>
+          <p class="small text-muted">
+           "Donde el buen servicio y la pasión por la cocina se fusionan, creamos experiencias culinarias inolvidables que alimentan no solo el cuerpo, sino también el alma, dejando en cada bocado una promesa de sabor y momentos que perduran." 
+          </p>
+          <ul class="small text-muted mb-3 ps-3">
+            <li>Atención amable e higenica</li>
+            <li>rol para la semana</li>
+            <li>Horarios de desayuno,almuerzo y cena</li>
+          </ul>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div>
+              <div class="small text-muted">Desde</div>
+              <strong>S/ 100</strong>
+            </div>
+            <a href="whatsapp.html" class="btn btn-sm btn-outline-primary">
+              Reservar
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- FAQs -->
+    <section class="mt-5">
+      <div class="row gy-4">
+        <div class="col-lg-6 fade-up">
+          <h4 class="fw-bold mb-3">Preguntas frecuentes</h4>
+          <p class="small text-muted mb-3">
+            Si tienes dudas adicionales, puedes escribirnos directamente por WhatsApp y te orientamos.
+          </p>
+
+          <div class="accordion" id="faq">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q1">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c1">
+                  ¿Cómo reservo un servicio?
+                </button>
+              </h2>
+              <div id="c1" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body small">
+                  Haz clic en “Reservar”, completa tus datos o escríbenos por WhatsApp. Coordinaremos la fecha y hora contigo.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c2">
+                  ¿Cómo verifican al personal?
+                </button>
+              </h2>
+              <div id="c2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body small">
+                  Revisamos referencias, antecedentes, experiencia previa y brindamos capacitación en trato al cliente y buenas prácticas.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="q3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c3">
+                  ¿Puedo modificar o cancelar una reserva?
+                </button>
+              </h2>
+              <div id="c3" class="accordion-collapse collapse" data-bs-parent="#faq">
+                <div class="accordion-body small">
+                  Sí, puedes escribirnos con anticipación para reprogramar o cancelar. Te ayudaremos a encontrar una nueva fecha.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lateral confianza -->
+        <div class="col-lg-6 fade-up delay-1">
+          <div class="trust-card p-4 rounded-4">
+            <h5 class="fw-bold mb-2">
+              <i class="fa-solid fa-shield-heart me-2 text-primary"></i>
+              Compromiso con la seguridad
+            </h5>
+            <p class="small text-muted">
+              Sabemos que abrir las puertas de tu casa es un acto de confianza. Por eso, acompañamos el proceso antes, durante y después del servicio.
+            </p>
+
+            <ul class="small text-muted ps-3 mb-3">
+              <li>Selección y filtro de personal</li>
+              <li>Comunicación directa con RUNAWA</li>
+              <li>Atención a reclamos y sugerencias</li>
+            </ul>
+
+            <a href="whatsapp.html" class="btn btn-primary btn-sm">
+              <i class="fa-brands fa-whatsapp me-1"></i> Quiero más información
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-4 text-center footer-soft">
+    <div class="container">
+      <p class="small text-muted mb-1">© 2025 RUWANA — Servicios para el hogar.</p>
+      <a href="whatsapp.html" class="small text-muted text-decoration-none">
+        <i class="fa-brands fa-whatsapp me-1"></i> Escríbenos por WhatsApp
+      </a>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a href="https://wa.me/51944543784" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
